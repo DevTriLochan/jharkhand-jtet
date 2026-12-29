@@ -207,3 +207,19 @@ footer a:hover{color:var(--gold);text-decoration:underline}
 .live-card h3{color:#ffd54f;margin:0 0 6px;font-size:24px}
 .live-card #liveCountdown{font-size:20px;font-weight:700;margin:10px 0;color:#fff}
 .live-card .btn.disabled{opacity:.55;pointer-events:none}
+
+/* === PALETTE: JTET emerald-gold, soft rounded === */
+:root{--navy:#064e3b;--navy2:#065f46;--blue:#047857;--saffron:#d97706;--saffron2:#f59e0b;--green:#059669;--bg:#eef7f1;--soft:#f0faf4;--line:#c8e6d5;--gold:#fde68a;--radius:16px}
+body{font-family:"Segoe UI",system-ui,"Noto Sans Devanagari",Arial,sans-serif}
+.site-header{border-bottom:3px solid #d97706;background:#fffef8}
+.brand h1{color:#064e3b}
+.emblem{background:radial-gradient(circle at 35% 30%,#059669,#064e3b);border-color:#f59e0b}
+.main-nav{background:#065f46}
+.nav-links a:hover,.nav-links a.active{border-bottom-color:#fbbf24}
+.hero{background:radial-gradient(700px 320px at 85% -60px,rgba(245,158,11,.35),transparent 60%),radial-gradient(600px 300px at 0% 110%,rgba(16,185,129,.5),transparent 60%),linear-gradient(120deg,#022c22,#064e3b 55%,#047857)}
+.notice-card .nc-head{background:#d97706}
+.card,.quick a,.table-box,.notice-card{border-radius:16px}
+.btn{border-radius:99px}
+th{background:#065f46}
+.stats{background:#064e3b}
+footer{background:#022c22}
